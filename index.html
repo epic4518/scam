@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Surprise</title>
+    <style>
+        /* Loving Vibe Animated Background */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            overflow: hidden;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 2.5rem 1.5rem;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 85%;
+            max-width: 350px;
+            border: 2px solid #ff385c;
+            z-index: 10;
+        }
+
+        .btn {
+            background: #ff385c;
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 56, 92, 0.3);
+            margin-top: 20px;
+            transition: transform 0.2s ease;
+        }
+
+        .btn:active { transform: scale(0.95); }
+
+        .hidden { display: none !important; }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            bottom: -10%;
+            color: rgba(255, 255, 255, 0.8);
+            user-select: none;
+            pointer-events: none;
+            z-index: 1;
+            animation: floatUp 5s linear forwards;
+        }
+
+        @keyframes floatUp {
+            to { 
+                transform: translateY(-120vh) rotate(360deg); 
+                opacity: 0; 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="p1" class="card">
+        <h1 style="color: #e73c7e;">Hey You! </h1>
+        <p>I made a little something for you. Want to see it?</p>
+        <button class="btn" onclick="showNext('p1', 'p2')">Click here to Start</button>
+    </div>
+
+    <div id="p2" class="card hidden">
+        <h1 style="color: #e73c7e;">kaisa lga mera mazak</h1>
+        <p>I have a surprise for you!</p>
+        <button class="btn" onclick="showNext('p2', 'p3')">Click-Click!</button>
+    </div>
+
+    <div id="p3" class="card hidden">
+        <h1 style="color: #e73c7e;">Abhi toh party shuru hui hai</h1>
+        <p>Just kidding that wasn't it</p>
+        <button class="btn" onclick="showNext('p3', 'p4')">Phod do button</button>
+    </div>
+    
+      <div id="p4" class="card hidden">
+        <h1 style="color: #e73c7e;">Nah nah climax abhi baki h😛</h1>
+        <p>You think it's over?</p>
+        <button class="btn" onclick="showNext('p4', 'p5')">Phurr.. chidiya udd!</button>
+    </div>
+         <div id="p5" class="card hidden">
+        <h1 style="color: #e73c7e;">Control! Bhawna.. Control!</h1>
+        <p>Are you getting Angry?</p>
+        <button class="btn" onclick="showNext('p5', 'p6')">Dhappa!!</button>
+    </div>
+      <div id="p6" class="card hidden">
+        <h1 style="color: #e73c7e;">Thoda aur dum lagao!</h1>
+        <p>okay,okay being serious now</p>
+        <button class="btn" onclick="showNext('p6', 'p7')">Click here to lose 10 calories</button>
+    </div>
+      <div id="p7" class="card hidden">
+        <h1 style="color: #e73c7e;">Error404:Patience Not Found</h1>
+        <p>System Loading.....</p>
+        <button class="btn" onclick="showNext('p7', 'p8')">click here for next page</button>
+    </div>
+      <div id="p8" class="card hidden">
+        <h1 style="color: #e73c7e;">Maza nhi aa rha kya?</h1>
+        <p>Are you frustrating?</p>
+        <button class="btn" onclick="showNext('p8', 'p9')">Click here for climax</button>
+    </div>
+     <div id="p9" class="card hidden">
+        <h1 style="color: #e73c7e;">Are peeche toh dekho!</h1>
+        <p>Wait,What is that behind you?</p>
+        <button class="btn" onclick="showNext('p9', 'p10')">click here for surprise</button>
+    </div>
+      <div id="p10" class="card hidden">
+        <h1 style="color: #e73c7e;">Agla button dabane se lottery lag sakti h.</h1>
+        <p>One of these buttons is a prize.</p>
+        <button class="btn" onclick="showNext('p10', 'p11')">Click here for magic</button>
+    </div>
+      <div id="p11" class="card hidden">
+        <h1 style="color: #e73c7e;">Wrong button,Try Again.</h1>
+        <p>Oops,that was a trap</p>
+        <button class="btn" onclick="showNext('p11', 'p12')">**Button: 1</button>
+    </div>
+      <div id="p12" class="card hidden">
+        <h1 style="color: #e73c7e;">Are you a Robot?
+                                    Prove it by clicking Again.</h1>
+        <p>Verification required.</p>
+        <button class="btn" onclick="showNext('p12', 'p13')">Click here for Dhamaka</button>
+    </div>
+      <div id="p13" class="card hidden">
+        <h1 style="color: #e73c7e;">Legend says she is still clicking.</h1>
+        <p>Time is passing..</p>
+        <button class="btn" onclick="showNext('p13', 'p14')">Ruko mat click kro</button>
+    </div>
+      <div id="p14" class="card hidden">
+        <h1 style="color: #e73c7e;">Boring lag rha h?
+                                    Toh Exit kr do{Mazak Tha}</h1>
+        <p>if you're bored just leave.</p>
+        <button class="btn" onclick="showNext('p14', 'p15')">keep faith in me</button>
+    </div>
+      <div id="p15" class="card hidden">
+        <h1 style="color: #e73c7e;">50% Loading.....{Actually 0%}</h1>
+        <p>Data fetching..99%</p>
+        <button class="btn" onclick="showNext('p15', 'p16')">Aage badho!</button>
+    </div>
+     <div id="p16" class="card hidden">
+        <h1 style="color: #e73c7e;">Iske bad wala Pakka last hai.</h1>
+        <p>Next one is last one</p>
+        <button class="btn" onclick="showNext('p16', 'p17')">Kismat azmao</button>
+    </div>
+      <div id="p17" class="card hidden">
+        <h1 style="color: #e73c7e;">Maine kha tha na? Last nhi tha.</h1>
+        <p>The liar hahahhhaha</p>
+        <button class="btn" onclick="showNext('p17', 'p18')">Ek click aur!</button>
+    </div>
+      <div id="p18" class="card hidden">
+        <h1 style="color: #e73c7e;">Ek glass paani pi lo,
+                                      Mehanat lag rhi hai.</h1>
+        <p>You look tired.Take a Breath</p>
+        <button class="btn" onclick="showNext('p18', 'p19')">Button dabao,dukh bhulao</button>
+    </div>
+      <div id="p19" class="card hidden">
+        <h1 style="color: #e73c7e;">Risk toh Spider-man ko lena padta h</h1>
+        <p>Don't give up .You are a genious</p>
+        <button class="btn" onclick="showNext('p19', 'p20')">Oye hoye,kya baat h!</button>
+    </div>
+      <div id="p20" class="card hidden">
+        <h1 style="color: #e73c7e;">Almost there... Keep going!</h1>
+        <p>The finish line is visible!</p>
+        <button class="btn" onclick="showNext('p20', 'p21')">Click here for next page</button>
+    </div>
+      <div id="p21" class="card hidden">
+        <h1 style="color: #e73c7e;">Surprised....?
+                                     Main bhi hu ki tum abhi tak yha ho.</h1>
+        <p>The Honest</p>
+        <button class="btn" onclick="showNext('p21', 'p22')">Aur dum lagao</button>
+    </div>
+      <div id="p22" class="card hidden">
+        <h1 style="color: #e73c7e;">Typing.....{Wait for it..}</h1>
+        <p>Sending Final Suprise file</p>
+        <button class="btn" onclick="showNext('p22', 'p23')">click here for magic</button>
+    </div>
+      <div id="p23" class="card hidden">
+        <h1 style="color: #e73c7e;">Last Warning,High level of craziness. </h1>
+        <p>Last Warning !</p>
+        <button class="btn" onclick="showNext('p23', 'p24')">Click to explode</button>
+    </div>
+
+   
+
+    <div id="p24" class="card hidden">
+        <h1 style="color: #e73c7e;">✨ Happy Birthday Bhawna! ✨</h1>
+        <p>I wish you a life full of laughter and love. Cheers to another amazing year !✨🌸</p>
+    </div>
+
+  
+
+
+    <script>
+        function showNext(currentId, nextId) {
+            // 1. Switch Pages immediately
+            document.getElementById(currentId).classList.add('hidden');
+            document.getElementById(nextId).classList.remove('hidden');
+
+            // 2. Start the heart rain
+            makeHearts();
+        }
+
+        function makeHearts() {
+            // Create a few hearts immediately on click
+            for(let i=0; i<5; i++) {
+                spawnHeart();
+            }
+            // Continue spawning hearts
+            setInterval(spawnHeart, 300);
+        }
+
+        function spawnHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.className = 'heart';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.fontSize = (Math.random() * 20 + 15) + 'px';
+            heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+            document.body.appendChild(heart);
+            
+            // Clean up memory
+            setTimeout(() => heart.remove(), 6000);
+        }
+    </script>
+</body>
+</html>
